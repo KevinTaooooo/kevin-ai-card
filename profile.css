@@ -48,6 +48,9 @@ p+p{margin-top:12px}
 .diag-photo{margin-top:20px}
 .diag-photo img{width:100%;border-radius:14px}
 .audience{padding:11px 14px;border-left:3px solid var(--red);background:var(--paper);font-size:.93rem;border-radius:0 8px 8px 0}
+#assistant .wrap{display:flow-root}
+.chat-thumb{float:right;width:150px;margin:0 0 10px 15px;border-radius:17px;overflow:hidden;box-shadow:0 8px 22px rgba(24,25,27,.13)}
+.chat-thumb img{display:block;width:100%;height:auto}
 #assistant aside{margin-top:22px;padding:15px 18px 16px;background:#fff;border-left:3px solid var(--red);border-radius:0 14px 14px 0;color:var(--text);line-height:1.75}
 #assistant aside b{display:block;margin-bottom:3px;color:var(--red);font-size:.78rem;letter-spacing:.12em}
 #assistant aside strong{color:var(--red)}
@@ -87,6 +90,7 @@ figcaption{font-size:.85rem;color:#666;text-align:center;margin-top:8px}
  p,aside,.diagnosis dd{text-align:justify;text-justify:inter-ideograph}
  .band{padding:66px 0 70px}
  .diag-photo{max-width:760px}
+ .chat-thumb{width:212px;margin:2px 0 14px 30px;border-radius:22px}
  #results{grid-template-columns:repeat(4,1fr)}
  #results div+div{border-left:1px solid var(--line)}
  nav a{font-size:.98rem}
